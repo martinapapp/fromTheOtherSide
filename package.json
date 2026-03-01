@@ -1,0 +1,14 @@
+{
+  "name": "from-the-other-side",
+  "version": "1.0.0",
+  "description": "A Node.js web app for recording and sharing paranormal sightings.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "sanitize-html": "^2.13.0"
+  }
+}
