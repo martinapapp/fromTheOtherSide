@@ -1,4 +1,4 @@
-# From the Other Side 👻
+# From the Other Side
 
 ![Node.js](https://img.shields.io/badge/Node.js-22+-339933?logo=node.js&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=black)
@@ -105,10 +105,6 @@ The server is pure Node.js with no framework. On startup it listens on port 8000
 
 1. Found a bug? Open an issue and I'll try to fix it.
 2. Advice? If you have ideas for improving the sighting submission flow or adding new paranormal features, let me know!
-
-### Guideline
-
-Please keep pull requests focused on a single change. Add a short description of what you changed and why. Avoid introducing external frameworks — the goal is to stay close to vanilla Node.js.
 
 ---
 
