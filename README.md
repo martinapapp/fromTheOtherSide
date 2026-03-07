@@ -5,6 +5,8 @@
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
 A community-driven web app for reporting, reading, and sharing paranormal sightings.
+*[link here](https://fromtheotherside-production.up.railway.app/)*
+*note: currently new sightings POSTed in production won't survive a redeploy*
 
 ## Index
 
@@ -111,5 +113,6 @@ The server is pure Node.js with no framework. On startup it listens on port 8000
 ## License
 
 Feel free to use this for your own practice!
+
 
 **MIT** License.
